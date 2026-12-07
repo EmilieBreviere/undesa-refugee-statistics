@@ -80,6 +80,6 @@ The script saves its outputs in the `output` folder (created if it doesn't exist
 - Certain events lead to the stock changing without individuals moving (naturalisation, cessation, revisions of estimates, and people already in the country being registered or recognised for the first time). 
 - Examples of registration exercises leading to changes in the stock but not in the flows: 
   - Pakistan 2007: registration cards were issued to Afghans already living in Pakistan. Pakistan's stock rose by 983,000 even though its net flow was -380,000, and Afghanistan's stock abroad grew by about 950,000 with no matching departures (https://www.unhcr.org/news/briefing-notes/registration-afghans-pakistan). 
-  - Iran 2022: a headcount counted Afghans already in Iran. Iran's stock rose by 2.6 million against a net flow of +388,000. Afghanistan's stock change was -3.0 million against a net flow of -811,000.
-- Some movements are harder to record and therefore not tracked, such as departures of asylum-seekers and OIP and resettlement outside UNHCR (https://reliefweb.int/report/iran-islamic-republic/iran-new-arrivals-afghanistan-november-2022). 
+  - Iran 2022: a headcount counted Afghans already in Iran. Iran's stock rose by 2.6 million against a net flow of +388,000. Afghanistan's stock change was -3.0 million against a net flow of -811,000 (https://reliefweb.int/report/iran-islamic-republic/iran-new-arrivals-afghanistan-november-2022).
+- Some movements are harder to record and therefore not tracked, such as departures of asylum-seekers and OIP and resettlement outside UNHCR. 
 
