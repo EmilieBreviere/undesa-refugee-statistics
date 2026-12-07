@@ -49,7 +49,7 @@ Not included in the stock: returned refugees, IDPs, returned IDPs, stateless per
 
 **Net flow** = inflow − outflow
 
-Every movement is counted once as an inflow (where the person arrives) and once as an outflow (where they leave), so net flows add up to zero worldwide in every year. The script stops with an error if they don't.
+Every movement is counted once as an inflow (where the person arrives), and once as an outflow (where they leave), so net flows add up to zero worldwide in every year. The script stops with an error if they don't.
 
 ## Not included
 
@@ -70,16 +70,16 @@ The script saves its outputs in the `output` folder (created if it doesn't exist
 
 ## Notes
 
-1. **Important to include GRP, TMP and ASR.** From 2000, GRP and TMP replace REF (REF has no rows after 1999), and ASR is separate from ASY. Dropping them as "sub-categories" loses 28.3 million of the 78.0 million arrivals in 2000-2025
-2. **Recording +1 in home country and -1 for host country.** The return should be accounted for as +1 for the home country and -1 for the host country it leaves. Same for arrivals (+1 where they arrive, -1 for the country of origin) and resettlement (+1 for the resettlement country, -1 for the country left).
+1. **Important to include GRP, TMP and ASR.** From 2000, GRP and TMP replace REF (REF has no rows after 1999), and ASR is separate from ASY. Dropping them as "sub-categories" loses 28.3 million of the 78.0 million arrivals in 2000-2025. 
+2. **Recording +1 in home country and -1 for host country.** The returns, arrivals and resettlements should be accounted for as +1 for the home country and -1 for the host country they leave. 
 3. **World net flow should be 0 every year.** Net flows summed over all countries should be zero each year.
-4. **Not including OOC because they have no flows** refugees + asylum-seekers + OIP. "Others of concern" have no flows, so including them creates gaps (e.g. 798,000 Afghans in Pakistan added in 2024 with no matching flow).
+4. **Not including OOC because they have no flows.** "Others of concern" have no flows, so including them creates gaps between stocks and flows. 
 
 ## Why stocks and flows don't match exactly
 
-- Certain events lead to the stock changing without individuals moving (naturalisation, cessation, revisions of estimates, and people already in the country being registered or recognised for the first time) 
+- Certain events lead to the stock changing without individuals moving (naturalisation, cessation, revisions of estimates, and people already in the country being registered or recognised for the first time). 
 - Examples of registration exercises leading to changes in the stock but not in the flows: 
-  - Pakistan 2007: registration cards were issued to Afghans already living in Pakistan. Pakistan's stock rose by 983,000 even though its net flow was -380,000, and Afghanistan's stock abroad grew by about 950,000 with no matching departures.
+  - Pakistan 2007: registration cards were issued to Afghans already living in Pakistan. Pakistan's stock rose by 983,000 even though its net flow was -380,000, and Afghanistan's stock abroad grew by about 950,000 with no matching departures (https://www.unhcr.org/news/briefing-notes/registration-afghans-pakistan). 
   - Iran 2022: a headcount counted Afghans already in Iran. Iran's stock rose by 2.6 million against a net flow of +388,000. Afghanistan's stock change was -3.0 million against a net flow of -811,000.
-- Some movements are harder to record and therefore not tracked such as departures of asylum-seekers and OIP and resettlement outside UNHCR.
+- Some movements are harder to record and therefore not tracked, such as departures of asylum-seekers and OIP and resettlement outside UNHCR (https://reliefweb.int/report/iran-islamic-republic/iran-new-arrivals-afghanistan-november-2022). 
 
