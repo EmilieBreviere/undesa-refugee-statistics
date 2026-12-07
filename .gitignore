@@ -1,0 +1,7 @@
+# Large input data: download from the UNHCR Refugee Data Portal (see the folder README)
+ResettlementRefugeesUNHCR.csv
+# Office lock files and macOS files
+~$*
+.DS_Store
+.Rhistory
+.RData
